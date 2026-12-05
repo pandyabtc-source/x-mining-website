@@ -886,13 +886,13 @@
             <div class="rc-item"><span class="rc-k" data-zh="美元汇率 USD/CNY" data-ru="Курс USD/CNY">美元汇率 USD/CNY</span><span class="rc-v rc-v-sm" id="rcUsdCny">—</span></div>
             <div class="rc-item"><span class="rc-k" data-zh="卢布汇率 RUB/CNY" data-ru="Курс RUB/CNY">卢布汇率 RUB/CNY</span><span class="rc-v rc-v-sm" id="rcRubCny">—</span></div>
           </div>
-          <div class="rc-unlock" aria-label="解锁详细版">
+          <div class="rc-unlock" aria-label="解锁详细版" data-zh-al="解锁详细版" data-ru-al="Открыть подробную версию">
             <div class="rc-mode-head">
               <h3 data-zh="详细版 · 完整测算" data-ru="Подробная версия · Полный расчёт">详细版 · 完整测算</h3>
               <span class="rc-rec-badge" id="rcUnlockBadge" data-zh="需授权" data-ru="Нужен доступ">需授权</span>
             </div>
             <div id="rcUnlockLocked">
-              <p class="rc-small" style="margin-top:8px;font-size:14px">详细版含完整金融模型测算与投资成本数据：币价敏感性图、三档币价对照、减半压力测试、现金流对比、分成示例与可调参数设定。经 Telegram 机器人授权或本页微信申请提交，审核通过后自动解锁；<b>授权有效期 24 小时。</b></p>
+              <p class="rc-small" style="margin-top:8px;font-size:14px"><span data-zh="详细版含完整金融模型测算与投资成本数据：币价敏感性图、三档币价对照、减半压力测试、现金流对比、分成示例与可调参数设定。经 Telegram 机器人授权或本页微信申请提交，审核通过后自动解锁；" data-ru="Подробная версия содержит полный расчёт финансовой модели и данные об инвестиционных затратах: график чувствительности к цене BTC, сравнение по трём ценовым сценариям, стресс-тест халвинга, сравнение денежных потоков, пример распределения дохода и настраиваемые параметры. Доступ открывается после авторизации через Telegram-бота или подачи заявки WeChat на этой странице и её одобрения; ">详细版含完整金融模型测算与投资成本数据：币价敏感性图、三档币价对照、减半压力测试、现金流对比、分成示例与可调参数设定。经 Telegram 机器人授权或本页微信申请提交，审核通过后自动解锁；</span><b data-zh="授权有效期 24 小时。" data-ru="срок действия доступа — 24 часа.">授权有效期 24 小时。</b></p>
               <div class="rc-unlock-actions">
                 <a class="rc-btn rc-btn-primary" href="https://t.me/Xpandyabot" target="_blank" rel="noopener" data-zh="Telegram 申请" data-ru="Заявка в Telegram">Telegram 申请</a>
                 <button class="rc-btn rc-btn-wx" type="button" id="rcWxOpen" aria-haspopup="dialog" aria-controls="rcWxOverlay" data-zh="微信申请" data-ru="Заявка через WeChat">微信申请</button>
@@ -927,7 +927,7 @@
             </div>
           </div>
 
-          <div class="rc-bench" aria-label="币价情景滑动测算">
+          <div class="rc-bench" aria-label="币价情景滑动测算" data-zh-al="币价情景滑动测算" data-ru-al="Сценарный расчёт по цене BTC">
             <div class="rc-bench-head">
               <div>
                 <div class="rc-bench-price" id="rcBenchPrice">—</div>
@@ -935,9 +935,9 @@
               </div>
               <span class="rc-rec-badge" data-zh="可滑动测算" data-ru="Ползунок активен">可滑动测算</span>
             </div>
-            <input class="rc-price-slider" id="rcPriceSlider" type="range" aria-label="BTC 情景币价（美元）" min="30000" max="150000" step="500" value="61905" />
+            <input class="rc-price-slider" id="rcPriceSlider" type="range" aria-label="BTC 情景币价（美元）" data-zh-al="BTC 情景币价（美元）" data-ru-al="Сценарная цена BTC (USD)" min="30000" max="150000" step="500" value="61905" />
             <div class="rc-bench-scale"><span>$30,000</span><span>$90,000</span><span>$150,000</span></div>
-            <div class="rc-tier-row" role="group" aria-label="币价快捷定位" id="rcTierRow">
+            <div class="rc-tier-row" role="group" aria-label="币价快捷定位" data-zh-al="币价快捷定位" data-ru-al="Быстрый выбор цены BTC" id="rcTierRow">
               <button type="button" data-price="live" class="active">实时价</button>
               <button type="button" data-price="72000">$72,000</button>
               <button type="button" data-price="85000">$85,000</button>
@@ -967,7 +967,7 @@
             </div>
           </div>
 
-          <div class="rc-mode-switch" role="group" aria-label="选择模式查看核心指标">
+          <div class="rc-mode-switch" role="group" aria-label="选择模式查看核心指标" data-zh-al="选择模式查看核心指标" data-ru-al="Выбор режима для просмотра ключевых показателей">
             <button type="button" id="rcHeroBtn1" aria-pressed="true" data-zh="模式一 · 合作分成 ★推荐" data-ru="Формат 1 · Доля в прибыли ★">模式一 · 合作分成 ★推荐</button>
             <button type="button" id="rcHeroBtn2" aria-pressed="false" data-zh="模式二 · 自营租赁" data-ru="Формат 2 · Хостинг">模式二 · 自营租赁</button>
           </div>
@@ -990,12 +990,12 @@
               <div class="rc-sub2" id="rcHPbSub"></div>
             </div>
           </div>
-          <p class="rc-small" style="margin-top:10px">模式一：公司按<b>净利润分成 21%</b>，不设上限，利润收窄时分成同步减少、与投资者共担风险；模式二：产出全部归投资者，不涉及分成。逐项对比见下方。</p>
+          <p class="rc-small" style="margin-top:10px"><span data-zh="模式一：公司按" data-ru="Формат 1: компания получает ">模式一：公司按</span><b data-zh="净利润分成 21%" data-ru="21% от чистой прибыли">净利润分成 21%</b><span data-zh="，不设上限，利润收窄时分成同步减少、与投资者共担风险；模式二：产出全部归投资者，不涉及分成。逐项对比见下方。" data-ru=" без верхнего предела; при снижении прибыли доля компании уменьшается пропорционально — компания разделяет риск с инвестором. Формат 2: вся добыча принадлежит инвестору, распределение дохода не применяется. Постатейное сравнение — ниже.">，不设上限，利润收窄时分成同步减少、与投资者共担风险；模式二：产出全部归投资者，不涉及分成。逐项对比见下方。</span></p>
 
 
           <div class="rc-wx-overlay" id="rcWxOverlay" hidden>
             <div class="rc-wx-panel" role="dialog" aria-modal="true" aria-labelledby="rcWxTitle">
-              <button class="rc-wx-close" type="button" id="rcWxClose" aria-label="关闭">&times;</button>
+              <button class="rc-wx-close" type="button" id="rcWxClose" aria-label="关闭" data-zh-al="关闭" data-ru-al="Закрыть">&times;</button>
               <h3 id="rcWxTitle" data-zh="微信申请" data-ru="Заявка через WeChat">微信申请</h3>
 
               <div id="rcWxFormView">
@@ -1003,15 +1003,15 @@
                 <form id="rcWxForm" novalidate>
                   <div class="rc-wx-field">
                     <label for="rcWxName" data-zh="称呼（必填）" data-ru="Имя (обязательно)">称呼（必填）</label>
-                    <input id="rcWxName" type="text" autocomplete="name" maxlength="40" placeholder="例如：张先生" />
+                    <input id="rcWxName" type="text" autocomplete="name" maxlength="40" placeholder="例如：张先生" data-zh-ph="例如：张先生" data-ru-ph="Например: г-н Чжан" />
                   </div>
                   <div class="rc-wx-field">
                     <label for="rcWxIdInput" data-zh="微信号（必填）" data-ru="WeChat ID (обязательно)">微信号（必填）</label>
-                    <input id="rcWxIdInput" type="text" autocomplete="off" maxlength="60" placeholder="您的微信号" />
+                    <input id="rcWxIdInput" type="text" autocomplete="off" maxlength="60" placeholder="您的微信号" data-zh-ph="您的微信号" data-ru-ph="Ваш ID в WeChat" />
                   </div>
                   <div class="rc-wx-field">
                     <label for="rcWxNote" data-zh="备注（选填）" data-ru="Комментарий (необязательно)">备注（选填）</label>
-                    <input id="rcWxNote" type="text" maxlength="120" placeholder="可填写意向模式、台数等" />
+                    <input id="rcWxNote" type="text" maxlength="120" placeholder="可填写意向模式、台数等" data-zh-ph="可填写意向模式、台数等" data-ru-ph="Можно указать интересующий формат, число установок и т. п." />
                   </div>
                   <p class="rc-wx-err" id="rcWxErr" role="alert"></p>
                   <button class="rc-btn rc-btn-primary rc-wx-copy" type="submit" id="rcWxSubmit" data-zh="提交申请" data-ru="Отправить заявку">提交申请</button>
@@ -1039,7 +1039,7 @@
                   <p class="rc-wx-desc" data-zh="输入申请编号查询审核状态；已批准将直接解锁详细版。" data-ru="Введите номер заявки, чтобы проверить статус; одобренная заявка сразу откроет подробную версию.">输入申请编号查询审核状态；已批准将直接解锁详细版。</p>
                   <div class="rc-wx-field">
                     <label for="rcWxRestoreInput" data-zh="申请编号" data-ru="Номер заявки">申请编号</label>
-                    <input id="rcWxRestoreInput" type="text" autocomplete="off" maxlength="80" placeholder="粘贴申请编号" />
+                    <input id="rcWxRestoreInput" type="text" autocomplete="off" maxlength="80" placeholder="粘贴申请编号" data-zh-ph="粘贴申请编号" data-ru-ph="Вставьте номер заявки" />
                   </div>
                   <button class="rc-btn rc-btn-primary rc-wx-copy" type="button" id="rcWxRestoreBtn" data-zh="查询并恢复" data-ru="Проверить и восстановить">查询并恢复</button>
                 </div>
@@ -1047,7 +1047,7 @@
                   <p class="rc-wx-desc" data-zh="编号丢了也没关系：输入申请时填写的微信号查询审核状态；已批准将直接解锁详细版。" data-ru="Если номер потерян: введите WeChat ID, указанный в заявке, чтобы проверить статус; одобренная заявка сразу откроет подробную версию.">编号丢了也没关系：输入申请时填写的微信号查询审核状态；已批准将直接解锁详细版。</p>
                   <div class="rc-wx-field">
                     <label for="rcWxLookupInput" data-zh="微信号" data-ru="WeChat ID">微信号</label>
-                    <input id="rcWxLookupInput" type="text" autocomplete="off" maxlength="60" placeholder="申请时填写的微信号" />
+                    <input id="rcWxLookupInput" type="text" autocomplete="off" maxlength="60" placeholder="申请时填写的微信号" data-zh-ph="申请时填写的微信号" data-ru-ph="ID в WeChat, указанный при подаче заявки" />
                   </div>
                   <button class="rc-btn rc-btn-primary rc-wx-copy" type="button" id="rcWxLookupBtn" data-zh="查询并恢复" data-ru="Проверить и восстановить">查询并恢复</button>
                 </div>
@@ -1224,11 +1224,11 @@
           <div class="rc-sub"><h3 data-zh="测算说明" data-ru="Примечания к расчёту">测算说明</h3></div>
           <ul class="rc-notes">
             <li data-zh="每月按 30 天计算；月产出按当前全网难度与区块奖励测算（鱼池口径），已扣矿池手续费，难度上升会降低产出。" data-ru="Месяц — 30 дней; добыча считается по текущей сложности сети и награде за блок (методика пула), за вычетом комиссии пула; рост сложности снижает добычу.">每月按 30 天计算；月产出按当前全网难度与区块奖励测算（鱼池口径），已扣矿池手续费，难度上升会降低产出。</li>
-            <li>月净收益已扣除运营成本。本页公开版只展示<b>产出、收益与回本周期</b>，成本与投入明细在授权解锁的详细版中完整展示。</li>
-            <li>回本周期已计入下一次减半（约 <b>2028 年 4 月</b>，奖励 3.125 → 1.5625 BTC）：当月收入降至 50%，其后 12 个月逐步恢复至恢复系数（默认 65%，可上方调节）。</li>
+            <li><span data-zh="月净收益已扣除运营成本。本页公开版只展示" data-ru="Месячная чистая прибыль указана уже за вычетом операционных расходов. В открытой версии страницы показаны только ">月净收益已扣除运营成本。本页公开版只展示</span><b data-zh="产出、收益与回本周期" data-ru="добыча, доход и срок окупаемости">产出、收益与回本周期</b><span data-zh="，成本与投入明细在授权解锁的详细版中完整展示。" data-ru="; детализация затрат и вложений полностью представлена в подробной версии, доступной после авторизации.">，成本与投入明细在授权解锁的详细版中完整展示。</span></li>
+            <li><span data-zh="回本周期已计入下一次减半（约 " data-ru="Срок окупаемости рассчитан с учётом следующего халвинга (ориентировочно ">回本周期已计入下一次减半（约 </span><b data-zh="2028 年 4 月" data-ru="апрель 2028 года">2028 年 4 月</b><span data-zh="，奖励 3.125 → 1.5625 BTC）：当月收入降至 50%，其后 12 个月逐步恢复至恢复系数（默认 65%，可上方调节）。" data-ru=", награда 3.125 → 1.5625 BTC): в месяц халвинга доход снижается до 50%, затем в течение 12 месяцев постепенно восстанавливается до коэффициента восстановления (по умолчанию 65%, настраивается в параметрах выше).">，奖励 3.125 → 1.5625 BTC）：当月收入降至 50%，其后 12 个月逐步恢复至恢复系数（默认 65%，可上方调节）。</span></li>
             <li data-zh="币价情景为假设值，并非价格预测，不保证达到。" data-ru="Ценовые сценарии — допущения, а не прогноз; достижение не гарантируется.">币价情景为假设值，并非价格预测，不保证达到。</li>
             <li data-zh="未计入停机维护、折旧与税费；结果仅供参考，不构成收益承诺。" data-ru="Без учёта простоев на обслуживание, амортизации и налогов; результаты справочные и не являются обещанием доходности.">未计入停机维护、折旧与税费；结果仅供参考，不构成收益承诺。</li>
-            <li>数据来源：行情由公司接口 api.x-mining.ru 提供（每分钟更新），币价来源标注于页面顶部；下次难度调整幅度由 mempool.space 估算。实时源不可用时回落到 <b>2026-11-27 快照</b>并标注，不假装实时；减半时间按剩余区块 × 600 秒推算。</li>
+            <li><span data-zh="数据来源：行情由公司接口 api.x-mining.ru 提供（每分钟更新），币价来源标注于页面顶部；下次难度调整幅度由 mempool.space 估算。实时源不可用时回落到 " data-ru="Источники данных: рыночные данные предоставляет API компании api.x-mining.ru (обновление каждую минуту), источник цены BTC указан в верхней части страницы; оценка следующего изменения сложности — mempool.space. Если источник реального времени недоступен, используются данные ">数据来源：行情由公司接口 api.x-mining.ru 提供（每分钟更新），币价来源标注于页面顶部；下次难度调整幅度由 mempool.space 估算。实时源不可用时回落到 </span><b data-zh="2026-11-27 快照" data-ru="снимка от 2026-11-27">2026-11-27 快照</b><span data-zh="并标注，不假装实时；减半时间按剩余区块 × 600 秒推算。" data-ru=" с соответствующей пометкой; время халвинга рассчитывается как остаток блоков × 600 секунд.">并标注，不假装实时；减半时间按剩余区块 × 600 秒推算。</span></li>
           </ul>
         </div>
 
@@ -1297,22 +1297,22 @@
     <!-- ============ 微信咨询面板（仅咨询留言，不涉及详细版授权） ============ -->
     <div class="rc-wx-overlay" id="rcConsultOverlay" hidden>
       <div class="rc-wx-panel" role="dialog" aria-modal="true" aria-labelledby="rcConsultTitle">
-        <button class="rc-wx-close" type="button" id="rcConsultClose" aria-label="关闭">&times;</button>
+        <button class="rc-wx-close" type="button" id="rcConsultClose" aria-label="关闭" data-zh-al="关闭" data-ru-al="Закрыть">&times;</button>
         <h3 id="rcConsultTitle" data-zh="微信咨询" data-ru="Консультация в WeChat">微信咨询</h3>
         <div id="rcConsultFormView">
           <p class="rc-wx-desc" data-zh="留下您的称呼、微信号和想咨询的问题，我们会添加您并回复。这是咨询留言，不会解锁详细版，也不是授权申请。" data-ru="Оставьте имя, WeChat ID и ваш вопрос — мы добавим вас и ответим. Это консультация: она не открывает подробную версию и не является заявкой на доступ.">留下您的称呼、微信号和想咨询的问题，我们会添加您并回复。这是咨询留言，不会解锁详细版，也不是授权申请。</p>
           <form id="rcConsultForm" novalidate>
             <div class="rc-wx-field">
               <label for="rcConsultName" data-zh="称呼（必填）" data-ru="Имя (обязательно)">称呼（必填）</label>
-              <input id="rcConsultName" type="text" autocomplete="name" maxlength="40" placeholder="例如：张先生" />
+              <input id="rcConsultName" type="text" autocomplete="name" maxlength="40" placeholder="例如：张先生" data-zh-ph="例如：张先生" data-ru-ph="Например: г-н Чжан" />
             </div>
             <div class="rc-wx-field">
               <label for="rcConsultWx" data-zh="微信号（必填）" data-ru="WeChat ID (обязательно)">微信号（必填）</label>
-              <input id="rcConsultWx" type="text" autocomplete="off" maxlength="60" placeholder="您的微信号" />
+              <input id="rcConsultWx" type="text" autocomplete="off" maxlength="60" placeholder="您的微信号" data-zh-ph="您的微信号" data-ru-ph="Ваш ID в WeChat" />
             </div>
             <div class="rc-wx-field">
               <label for="rcConsultNote" data-zh="咨询内容（必填）" data-ru="Ваш вопрос (обязательно)">咨询内容（必填）</label>
-              <input id="rcConsultNote" type="text" maxlength="200" placeholder="例如：想了解模式一的投入与回本" />
+              <input id="rcConsultNote" type="text" maxlength="200" placeholder="例如：想了解模式一的投入与回本" data-zh-ph="例如：想了解模式一的投入与回本" data-ru-ph="Например: хочу узнать о вложениях и окупаемости по формату 1" />
             </div>
             <p class="rc-wx-err" id="rcConsultErr" role="alert"></p>
             <button class="rc-btn rc-btn-primary rc-wx-copy" type="submit" id="rcConsultSubmit" data-zh="提交咨询" data-ru="Отправить вопрос">提交咨询</button>
@@ -1353,6 +1353,16 @@
             var v = nodes[i].getAttribute(lang === 'ru' ? 'data-ru' : 'data-zh');
             if (v !== null) nodes[i].textContent = v;
           }
+          var phNodes = document.querySelectorAll('[data-zh-ph]');
+          for (var j = 0; j < phNodes.length; j++) {
+            var pv = phNodes[j].getAttribute(lang === 'ru' ? 'data-ru-ph' : 'data-zh-ph');
+            if (pv !== null) phNodes[j].placeholder = pv;
+          }
+          var alNodes = document.querySelectorAll('[data-zh-al]');
+          for (var k = 0; k < alNodes.length; k++) {
+            var av = alNodes[k].getAttribute(lang === 'ru' ? 'data-ru-al' : 'data-zh-al');
+            if (av !== null) alNodes[k].setAttribute('aria-label', av);
+          }
         }
         btnZh.addEventListener('click', function () { setLang('zh'); });
         btnRu.addEventListener('click', function () { setLang('ru'); });
@@ -1388,6 +1398,11 @@
           if (Object.is(n, -0)) n = 0;
           return n.toLocaleString("zh-CN", { minimumFractionDigits: d, maximumFractionDigits: d });
         }
+        function fmtBlocks(n) {
+          if (!isFinite(n)) return "—";
+          return isRu() ? Number(n).toLocaleString("ru-RU") : fmt(n);
+        }
+        function blocksText(n) { return L("剩 ", "осталось ") + fmtBlocks(n) + L(" 个区块", " блоков"); }
         function halvingInfo(height, nowMs) {
           var remaining = Math.max(0, HALVING_HEIGHT - height);
           var ms = remaining * 600000;
@@ -1466,7 +1481,7 @@
         var S = {
           price: SNAP.price, priceSource: null, priceLive: false, priceAt: null,
           hash: SNAP.hash, diff: SNAP.diff, height: SNAP.height, timeAvg: 600000,
-          memAdj: { source: "snapshot", pct: SNAP.adj.pct, remainingBlocks: SNAP.adj.remainingBlocks, nextT: SNAP.diff / 1e12 * (1 + SNAP.adj.pct / 100), timeText: "剩 " + fmt(SNAP.adj.remainingBlocks) + " 个区块" },
+          memAdj: { source: "snapshot", pct: SNAP.adj.pct, remainingBlocks: SNAP.adj.remainingBlocks, nextT: SNAP.diff / 1e12 * (1 + SNAP.adj.pct / 100), timeText: blocksText(SNAP.adj.remainingBlocks) },
           dailySource: null, dailyAt: null, dailyStale: false, dailyIsSnapshot: true, failedSources: [], usdCny: null, rubCny: null
         };
         /* ---------- 可调参数（详细版底部「参数设定」）：仅存本机浏览器 localStorage，不回传服务器 ---------- */
@@ -1557,17 +1572,18 @@
           $("rcPrice").textContent = "$" + fmt(S.price);
           $("rcHash").textContent = fmt(S.hash, 1) + " EH/s";
           $("rcDiff").textContent = fmt(S.diff / 1e12, 2) + " T";
-          $("rcDaily").textContent = dailyPerMiner(p, 1).toFixed(8) + " BTC/天";
+          $("rcDaily").textContent = dailyPerMiner(p, 1).toFixed(8) + L(" BTC/天", " BTC/сут.");
           if ($("rcUsdCny")) $("rcUsdCny").textContent = fmt(p.usd, 3);
           if ($("rcRubCny")) $("rcRubCny").textContent = "¥1 = " + fmt(S.rubCny || FX_FALLBACK.rub, 2) + " ₽";
           $("rcHalving").textContent = halving.text;
           var adj = S.memAdj;
+          if (adj && adj.source === "snapshot" && typeof adj.remainingBlocks === "number") adj.timeText = blocksText(adj.remainingBlocks);
           if (adj && typeof adj.pct === "number" && isFinite(adj.pct)) {
             var nextT = (typeof adj.nextT === "number" && adj.nextT > 0) ? adj.nextT : (S.diff / 1e12) * (1 + adj.pct / 100);
             var pctStr = (adj.pct >= 0 ? "+" : "") + fmt(adj.pct, 2) + "%";
             $("rcNextDiff").textContent = fmt(nextT, 2) + " T（" + pctStr + (adj.source === "estimate" ? L(" · 估算", " · оценка") : "") + "）· " + adj.timeText;
           } else if (adj && typeof adj.remainingBlocks === "number") {
-            $("rcNextDiff").textContent = "— · 剩 " + fmt(adj.remainingBlocks) + " 个区块";
+            $("rcNextDiff").textContent = "— · " + blocksText(adj.remainingBlocks);
           } else { $("rcNextDiff").textContent = "—"; }
           var updEl = $("rcUpdatedAt");
           if (updEl) {
@@ -1682,6 +1698,8 @@
         /* ---------- 参数设定输入框同步（不覆盖正在输入的框） ---------- */
         function setVal(id, v) { var el = $(id); if (el && document.activeElement !== el) el.value = (v === null || v === undefined) ? "" : v; }
         function syncParamInputs() {
+          var liveBtnEl = $("rcPLive");
+          if (liveBtnEl) liveBtnEl.textContent = L("实时价", "Текущая цена");
           setVal("rcPPrice", Math.round(sliderPrice !== null ? sliderPrice : S.price));
           var hint = $("rcPPriceHint");
           if (hint) hint.textContent = sliderPrice !== null
@@ -1714,7 +1732,10 @@
         /* ---------- 详细版渲染（仅授权解锁后调用）：敏感性图 / 三档对照 / 减半压力测试 / 现金流支出 / 分币示例 ---------- */
         function fmtY(v) {
           var a = Math.abs(v);
-          if (a >= 10000) return "¥" + (v / 10000).toFixed(1).replace(/\.0$/, "") + "万";
+          if (a >= 10000) {
+            if (isRu()) return "¥" + (v / 1000).toFixed(1).replace(/\.0$/, "").replace(".", ",") + " тыс.";
+            return "¥" + (v / 10000).toFixed(1).replace(/\.0$/, "") + "万";
+          }
           return "¥" + fmt(v);
         }
         function netCell(v) {
@@ -1951,7 +1972,7 @@
           var cf1 = cur.m1.costs * (1 - p.share), cf2 = cur.m2.costs;
           var cfMax = Math.max(cf1, cf2, 1);
           function cfRow(label, v, color) {
-            return "<div><div class='rc-cf-head'><span>" + label + "</span><b>¥" + fmt(v) + " / 月</b></div>"
+            return "<div><div class='rc-cf-head'><span>" + label + "</span><b>¥" + fmt(v) + L(" / 月", " / мес.") + "</b></div>"
               + "<div class='rc-cf-track'><div class='rc-cf-fill' style='width:" + Math.max(2, v / cfMax * 100).toFixed(1) + "%;background:" + color + "'></div></div></div>";
           }
           $("rcCfBars").innerHTML = "<div class='rc-cf-row'>" + cfRow(L("模式一 · 合作分成（投资者承担 79%）", "Формат 1 · Доля в прибыли (инвестор платит 79%)"), cf1, "#3fe3c5") + cfRow(L("模式二 · 自营租赁（投资者全额承担）", "Формат 2 · Хостинг (инвестор платит полностью)"), cf2, "#8fd0e8") + "</div>";
@@ -2067,10 +2088,10 @@
             if (!S.dailyIsSnapshot && S.height > 0) {
               if (S.memAdj && S.memAdj.source === "snapshot" && typeof S.memAdj.pct === "number") {
                 S.memAdj.nextT = S.diff / 1e12 * (1 + S.memAdj.pct / 100);
-                S.memAdj.timeText = L("剩 ", "Осталось ") + fmt(S.memAdj.remainingBlocks) + L(" 个区块", " блоков");
+                S.memAdj.timeText = blocksText(S.memAdj.remainingBlocks);
               } else if (!(S.memAdj && S.memAdj.source === "mempool")) {
                 var rem = 2016 - (S.height % 2016); if (rem === 2016) rem = 0;
-                S.memAdj = { source: "height", pct: null, remainingBlocks: rem, nextT: null, timeText: L("剩 ", "Осталось ") + fmt(rem) + L(" 个区块", " блоков") };
+                S.memAdj = { source: "height", pct: null, remainingBlocks: rem, nextT: null, timeText: blocksText(rem) };
               }
             }
             render();
@@ -2083,7 +2104,7 @@
                 var when = j.estimatedRetargetDate ? new Date(j.estimatedRetargetDate) : null;
                 S.memAdj = { source: "mempool", pct: j.difficultyChange, remainingBlocks: isFinite(j.remainingBlocks) ? Math.round(j.remainingBlocks) : null,
                   nextT: S.diff / 1e12 * (1 + j.difficultyChange / 100),
-                  timeText: L("剩 ", "Осталось ") + fmt(Math.round(j.remainingBlocks || 0)) + L(" 个区块", " блоков") + (when ? (isRu() ? " · ≈ " + when.getDate() + "." + (when.getMonth() + 1) : " · 约 " + (when.getMonth() + 1) + "月" + when.getDate() + "日") : "") };
+                  timeText: blocksText(Math.round(j.remainingBlocks || 0)) + (when ? (isRu() ? " · ≈ " + when.getDate() + "." + (when.getMonth() + 1) : " · 约 " + (when.getMonth() + 1) + "月" + when.getDate() + "日") : "") };
                 if (isFinite(j.timeAvg) && j.timeAvg > 0) S.timeAvg = j.timeAvg;
                 adjInFlight = false; render();
               } else next();
