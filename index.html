@@ -950,6 +950,8 @@
                 <div class="rc-bm-row"><span data-zh="每月产出（投资者实际获得）" data-ru="Добыча в месяц (фактически инвестору)">每月产出（投资者实际获得）</span><b id="rcB1Out">—</b></div>
                 <div class="rc-bm-row"><span data-zh="回本周期（计入减半）" data-ru="Окупаемость (с учётом халвинга)">回本周期（计入减半）</span><b id="rcB1PbH">—</b></div>
                 <div class="rc-bm-row"><span data-zh="减半后月净利（恢复后稳态）" data-ru="Чистая прибыль после халвинга (стабильный уровень)">减半后月净利（恢复后稳态）</span><b id="rcB1NetR">—</b></div>
+                <div class="rc-bm-row"><span data-zh="关机币价" data-ru="Цена отключения">关机币价</span><b id="rcB1Shut">—</b></div>
+                <div class="rc-bm-row"><span data-zh="盈亏平衡币价（36 个月回本）" data-ru="Цена безубыточности (окупаемость за 36 мес.)">盈亏平衡币价（36 个月回本）</span><b id="rcB1Be">—</b></div>
               </div>
               <div class="rc-bench-mode">
                 <div class="rc-mode-head"><span class="rc-swatch" style="background:var(--rc-m2)"></span><h3 data-zh="模式二 · 自营租赁" data-ru="Формат 2 · Хостинг">模式二 · 自营租赁</h3></div>
@@ -957,6 +959,8 @@
                 <div class="rc-bm-row"><span data-zh="每月产出（投资者实际获得）" data-ru="Добыча в месяц (фактически инвестору)">每月产出（投资者实际获得）</span><b id="rcB2Out">—</b></div>
                 <div class="rc-bm-row"><span data-zh="回本周期（计入减半）" data-ru="Окупаемость (с учётом халвинга)">回本周期（计入减半）</span><b id="rcB2PbH">—</b></div>
                 <div class="rc-bm-row"><span data-zh="减半后月净利（恢复后稳态）" data-ru="Чистая прибыль после халвинга (стабильный уровень)">减半后月净利（恢复后稳态）</span><b id="rcB2NetR">—</b></div>
+                <div class="rc-bm-row"><span data-zh="关机币价" data-ru="Цена отключения">关机币价</span><b id="rcB2Shut">—</b></div>
+                <div class="rc-bm-row"><span data-zh="盈亏平衡币价（36 个月回本）" data-ru="Цена безубыточности (окупаемость за 36 мес.)">盈亏平衡币价（36 个月回本）</span><b id="rcB2Be">—</b></div>
               </div>
             </div>
             <div class="rc-recovery-row">
@@ -1141,6 +1145,7 @@
             </div>
             <div class="rc-panel">
               <div id="rcCfBars"></div>
+              <div id="rcCfPrices"></div>
             </div>
 
             <div class="rc-sub">
@@ -1226,6 +1231,7 @@
             <li data-zh="每月按 30 天计算；月产出按当前全网难度与区块奖励测算（鱼池口径），已扣矿池手续费，难度上升会降低产出。" data-ru="Месяц — 30 дней; добыча считается по текущей сложности сети и награде за блок (методика пула), за вычетом комиссии пула; рост сложности снижает добычу.">每月按 30 天计算；月产出按当前全网难度与区块奖励测算（鱼池口径），已扣矿池手续费，难度上升会降低产出。</li>
             <li><span data-zh="月净收益已扣除运营成本。本页公开版只展示" data-ru="Месячная чистая прибыль указана уже за вычетом операционных расходов. В открытой версии страницы показаны только ">月净收益已扣除运营成本。本页公开版只展示</span><b data-zh="产出、收益与回本周期" data-ru="добыча, доход и срок окупаемости">产出、收益与回本周期</b><span data-zh="，成本与投入明细在授权解锁的详细版中完整展示。" data-ru="; детализация затрат и вложений полностью представлена в подробной версии, доступной после авторизации.">，成本与投入明细在授权解锁的详细版中完整展示。</span></li>
             <li><span data-zh="回本周期已计入下一次减半（约 " data-ru="Срок окупаемости рассчитан с учётом следующего халвинга (ориентировочно ">回本周期已计入下一次减半（约 </span><b data-zh="2028 年 4 月" data-ru="апрель 2028 года">2028 年 4 月</b><span data-zh="，奖励 3.125 → 1.5625 BTC）：当月收入降至 50%，其后 12 个月逐步恢复至恢复系数（默认 65%，可上方调节）。" data-ru=", награда 3.125 → 1.5625 BTC): в месяц халвинга доход снижается до 50%, затем в течение 12 месяцев постепенно восстанавливается до коэффициента восстановления (по умолчанию 65%, настраивается в параметрах выше).">，奖励 3.125 → 1.5625 BTC）：当月收入降至 50%，其后 12 个月逐步恢复至恢复系数（默认 65%，可上方调节）。</span></li>
+            <li data-zh="关机币价只计月度运营成本：币价跌破它，单月现金流转负；盈亏平衡币价在此基础上还计入初始投入回收——按 36 个月合同期、计入减半测算，币价高于它即可在合同期内收回全部投入。两项均随全网难度与汇率浮动。" data-ru="Цена отключения учитывает только ежемесячные операционные затраты: если цена опускается ниже неё, месячный денежный поток становится отрицательным. Цена безубыточности дополнительно учитывает возврат первоначальных вложений: при сроке договора 36 месяцев и с учётом халвинга цена выше неё позволяет вернуть все вложения в пределах срока договора. Оба показателя меняются вместе со сложностью сети и валютными курсами.">关机币价只计月度运营成本：币价跌破它，单月现金流转负；盈亏平衡币价在此基础上还计入初始投入回收——按 36 个月合同期、计入减半测算，币价高于它即可在合同期内收回全部投入。两项均随全网难度与汇率浮动。</li>
             <li data-zh="币价情景为假设值，并非价格预测，不保证达到。" data-ru="Ценовые сценарии — допущения, а не прогноз; достижение не гарантируется.">币价情景为假设值，并非价格预测，不保证达到。</li>
             <li data-zh="未计入停机维护、折旧与税费；结果仅供参考，不构成收益承诺。" data-ru="Без учёта простоев на обслуживание, амортизации и налогов; результаты справочные и не являются обещанием доходности.">未计入停机维护、折旧与税费；结果仅供参考，不构成收益承诺。</li>
             <li><span data-zh="数据来源：行情由公司接口 api.x-mining.ru 提供（每分钟更新），币价来源标注于页面顶部；下次难度调整幅度由 mempool.space 估算。实时源不可用时回落到 " data-ru="Источники данных: рыночные данные предоставляет API компании api.x-mining.ru (обновление каждую минуту), источник цены BTC указан в верхней части страницы; оценка следующего изменения сложности — mempool.space. Если источник реального времени недоступен, используются данные ">数据来源：行情由公司接口 api.x-mining.ru 提供（每分钟更新），币价来源标注于页面顶部；下次难度调整幅度由 mempool.space 估算。实时源不可用时回落到 </span><b data-zh="2026-11-27 快照" data-ru="снимка от 2026-11-27">2026-11-27 快照</b><span data-zh="并标注，不假装实时；减半时间按剩余区块 × 600 秒推算。" data-ru=" с соответствующей пометкой; время халвинга рассчитывается как остаток блоков × 600 секунд.">并标注，不假装实时；减半时间按剩余区块 × 600 秒推算。</span></li>
@@ -1463,6 +1469,34 @@
           m.paybackH = paybackPath(m.capexEx, m.revenue, m.costs, isMode1, p.share, halvingMonths, p.recovery);
           return m;
         }
+        /* ---------- 反算币价（与情景币价无关，只随难度/汇率/聚合成本/恢复系数变） ----------
+           关机币价：月产出价值恰好覆盖月运营成本、月净利为零时的币价 = costs ÷ (btcGross × usd)；
+           模式一分成只对正毛利提取，净利为零的临界点同样在收入=成本处，投资者口径与全口径一致。
+           盈亏平衡币价：沿 paybackPath 同一逐月净现金流路径（减半当月系数 0.5、其后 12 个月线性恢复至 R），
+           对币价二分求解，使 36 个月累计净利恰好等于回本基数 capexEx（不含可退押金）。 */
+        function cumNetMonths(revFull, costs, isMode1, share, H, R, months) {
+          var cum = 0;
+          for (var i = 1; i <= months; i++) cum += netAtScale(revFull, costs, isMode1, share, factorIntegral(i - 1, i, H, R));
+          return cum;
+        }
+        function reversePrices(p, agg, isMode1, halvingMonths) {
+          var btcGross = dailyPerMiner(p, 1) * SPEC.miners * SPEC.days * (1 - POOL_FEE);
+          var out = { shut: Infinity, be: Infinity };
+          if (!(btcGross > 0) || !(p.usd > 0)) return out;
+          out.shut = agg.costs / (btcGross * p.usd);
+          function cumAt(price) { return cumNetMonths(btcGross * price * p.usd, agg.costs, isMode1, p.share, halvingMonths, p.recovery, 36); }
+          var lo = 0, hi = 1000, guard = 0;
+          while (cumAt(hi) < agg.capexEx && guard++ < 40) hi *= 2;
+          if (cumAt(hi) >= agg.capexEx) {
+            for (var it = 0; it < 60; it++) { var mid = (lo + hi) / 2; if (cumAt(mid) < agg.capexEx) lo = mid; else hi = mid; }
+            out.be = (lo + hi) / 2;
+          }
+          return out;
+        }
+        function fmtPricePair(usdVal, p) {
+          if (!isFinite(usdVal)) return "—";
+          return "$" + fmt(Math.round(usdVal)) + L("（约 ¥", " (≈ ¥") + fmt(Math.round(usdVal * p.usd)) + L("）", ")");
+        }
         function fmtPayback(pb, netA) {
           if (!isFinite(pb)) return (typeof netA === "number" && netA <= 0) ? L("无法回本（减半后现金流为负）", "Не окупается (денежный поток после халвинга отрицательный)") : L("无法回本", "Не окупается");
           if (pb > 60) return L("约 " + fmt(pb, 0) + " 个月（实际难以回本）", "≈ " + fmt(pb, 0) + " мес. (фактически не окупается)");
@@ -1624,6 +1658,13 @@
           $("rcB2PbH").textContent = fmtPayback(bench.m2.paybackH, bench.m2.netR);
           if ($("rcB1NetR")) $("rcB1NetR").textContent = "¥" + fmt(bench.m1.netR);
           if ($("rcB2NetR")) $("rcB2NetR").textContent = "¥" + fmt(bench.m2.netR);
+          /* 反算币价：不随情景币价滑块变化，只随难度/汇率/聚合成本/恢复系数重算 */
+          var rp1 = reversePrices(p, p.agg1, true, halving.months);
+          var rp2 = reversePrices(p, p.agg2, false, halving.months);
+          if ($("rcB1Shut")) $("rcB1Shut").textContent = fmtPricePair(rp1.shut, p);
+          if ($("rcB1Be")) $("rcB1Be").textContent = fmtPricePair(rp1.be, p);
+          if ($("rcB2Shut")) $("rcB2Shut").textContent = fmtPricePair(rp2.shut, p);
+          if ($("rcB2Be")) $("rcB2Be").textContent = fmtPricePair(rp2.be, p);
           $("rcRecVal").textContent = recoveryPct + "%";
 
           /* hero */
@@ -1689,6 +1730,8 @@
             netRTie ? L("基本持平", "Практически паритет") : netRWin ? L("减半恢复后模式一月净利更高", "После восстановления формат 1 прибыльнее") : L("减半恢复后模式二月净利更高", "После восстановления формат 2 прибыльнее"), !netRWin, netRWin);
           html += rowPb(L("回本周期（不计减半）", "Окупаемость (без халвинга)"), fmtPayback(m1.payback, m1.net), fmtPayback(m2.payback, m2.net), pbTie ? L("基本持平", "Практически паритет") : pbWin ? L("模式一回本更快", "Формат 1 окупается быстрее") : L("模式二回本更快", "Формат 2 окупается быстрее"), !pbWin, pbWin);
           html += rowPb(L("回本周期（计入减半 · 含恢复）", "Окупаемость (с халвингом и восстановлением)"), fmtPayback(m1.paybackH, m1.netR), fmtPayback(m2.paybackH, m2.netR), pbHTie ? L("基本持平", "Практически паритет") : pbHWin ? L("计入减半后模式一回本更快", "С учётом халвинга формат 1 окупается быстрее") : L("计入减半后模式二回本更快", "С учётом халвинга формат 2 окупается быстрее"), !pbHWin, pbHWin);
+          html += row(L("关机币价", "Цена отключения"), fmtPricePair(rp1.shut, p), fmtPricePair(rp2.shut, p), L("月度运营成本线：币价跌破它，单月现金流转负", "Линия месячных операционных затрат: ниже неё месячный денежный поток становится отрицательным"), true, false);
+          html += row(L("盈亏平衡币价（36 个月回本）", "Цена безубыточности (окупаемость за 36 мес.)"), fmtPricePair(rp1.be, p), fmtPricePair(rp2.be, p), L("含初始投入的回本线：按 36 个月合同期、计入减半测算", "Линия окупаемости с учётом первоначальных вложений: срок договора 36 мес., с учётом халвинга"), true, false);
           $("rcCompareBody").innerHTML = html;
           if (detailUnlocked) renderDetail(bp, halving);
           syncParamInputs();
@@ -1976,6 +2019,14 @@
               + "<div class='rc-cf-track'><div class='rc-cf-fill' style='width:" + Math.max(2, v / cfMax * 100).toFixed(1) + "%;background:" + color + "'></div></div></div>";
           }
           $("rcCfBars").innerHTML = "<div class='rc-cf-row'>" + cfRow(L("模式一 · 合作分成（投资者承担 79%）", "Формат 1 · Доля в прибыли (инвестор платит 79%)"), cf1, "#3fe3c5") + cfRow(L("模式二 · 自营租赁（投资者全额承担）", "Формат 2 · Хостинг (инвестор платит полностью)"), cf2, "#8fd0e8") + "</div>";
+
+          /* 反算币价（与现金流支出同口径聚合量前端计算，不依赖后端新增字段；不随情景币价变化） */
+          var dp1 = reversePrices(p, p.agg1, true, halving.months), dp2 = reversePrices(p, p.agg2, false, halving.months);
+          var DL1 = L("模式一 · 合作分成", "Формат 1 · Доля в прибыли"), DL2 = L("模式二 · 自营租赁", "Формат 2 · Хостинг"), DLN = L("说明", "Пояснение");
+          $("rcCfPrices").innerHTML = "<table class='rc-table' style='margin-top:16px'><tbody>"
+            + "<tr><td class='rc-metric'>" + L("关机币价", "Цена отключения") + "</td><td data-l='" + DL1 + "' class='rc-col-m1'>" + fmtPricePair(dp1.shut, p) + "</td><td data-l='" + DL2 + "'>" + fmtPricePair(dp2.shut, p) + "</td><td data-l='" + DLN + "' class='rc-adv tie'>" + L("月度运营成本线：币价跌破它，单月现金流转负", "Линия месячных операционных затрат: ниже неё месячный денежный поток становится отрицательным") + "</td></tr>"
+            + "<tr><td class='rc-metric'>" + L("盈亏平衡币价（36 个月回本）", "Цена безубыточности (окупаемость за 36 мес.)") + "</td><td data-l='" + DL1 + "' class='rc-col-m1'>" + fmtPricePair(dp1.be, p) + "</td><td data-l='" + DL2 + "'>" + fmtPricePair(dp2.be, p) + "</td><td data-l='" + DLN + "' class='rc-adv tie'>" + L("含初始投入的回本线：按 36 个月合同期、计入减半测算", "Линия окупаемости с учётом первоначальных вложений: срок договора 36 мес., с учётом халвинга") + "</td></tr>"
+            + "</tbody></table>";
 
           /* 结算示例数字 — 跟随当前选中模式 */
           if (heroMode === 1) {
